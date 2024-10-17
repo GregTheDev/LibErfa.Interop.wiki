@@ -22,7 +22,7 @@ The following functions are currently available. If the function you need is not
 | [atioq](http://www.iausofa.org/2023_1011_C/sofa/atioq.html) |  quick CIRS -> observed |
 | [ld](http://www.iausofa.org/2023_1011_C/sofa/ld.html) |  light deflection by a single solar-system body |
 
-# Vector/Matrix library [(SOFA)](http://www.iausofa.org/2023_1011_C/sofa/sofa_vml.lis)
+# Vector/Matrix library
 
 ## Spherical/Cartesian conversions
 
